@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="林輊憲的專業履歷與工作經歷">
+<title>林輊憲｜專業履歷</title>
+<style>
+:root{--navy:#142b45;--blue:#315b80;--gold:#c89b55;--ink:#263648;--muted:#66778a;--line:#e3e9ef;--bg:#edf1f5;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",Arial,sans-serif;line-height:1.7}
+.toolbar{max-width:1080px;margin:22px auto 14px;padding:0 20px;display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+button{border:0;border-radius:8px;padding:10px 16px;background:var(--navy);color:white;font-size:14px;cursor:pointer}
+button.light{background:white;color:var(--navy);border:1px solid var(--line)}
+.resume{max-width:1080px;margin:0 auto 40px;background:var(--white);box-shadow:0 14px 45px #1a304515;display:grid;grid-template-columns:315px 1fr;min-height:1100px}
+aside{background:var(--navy);color:#f4f7fa;padding:42px 32px}
+.profile-mark{width:100px;height:100px;border-radius:50%;display:grid;place-items:center;border:1px solid #ffffff75;background:#ffffff12;color:#e9d3ad;font-size:34px;font-weight:700;letter-spacing:3px;margin-bottom:22px}
+.name{font-size:30px;line-height:1.25;letter-spacing:3px;margin:0}
+.en-name{font-size:13px;color:#d9b77e;letter-spacing:1.5px;margin:8px 0 24px}
+.side-title{font-size:13px;letter-spacing:2px;color:#e0b978;margin:30px 0 12px;padding-bottom:7px;border-bottom:1px solid #ffffff30}
+.contact p{font-size:13px;color:#e1e8ef;margin:8px 0;overflow-wrap:anywhere}
+.side-list{padding-left:18px;margin:0}
+.side-list li{font-size:13px;color:#e1e8ef;margin:7px 0}
+main{padding:48px 50px}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:700}
+.summary{font-size:14px;color:#536477;margin:12px 0 34px}
+section{margin:0 0 30px}
+.section-title{font-size:17px;color:var(--navy);letter-spacing:1px;margin:0 0 16px;padding-bottom:9px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.section-title:before{content:"";width:4px;height:19px;background:var(--gold);border-radius:4px}
+.entry{margin-bottom:19px}
+.entry-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.entry strong{font-size:14px;color:#1d3550}
+.date{font-size:12px;color:var(--muted)}
+.entry p,.entry li{font-size:13px;color:#596a7c;margin:6px 0}
+.entry ul{padding-left:19px;margin:7px 0}
+.skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px 20px}
+.skill-top{display:flex;justify-content:space-between;gap:8px;font-size:13px}
+.skill-top span:first-child{color:#31465d}
+.level{color:var(--muted);font-size:11px}
+.track{height:6px;border-radius:8px;background:#edf1f5;margin-top:6px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,var(--blue),#6f91ad);border-radius:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:12px;padding:5px 10px;border-radius:6px;background:#f1f5f8;color:#38536d;border:1px solid #e3eaf0}
+.cert{padding:12px 14px;border:1px solid var(--line);border-radius:8px;margin:9px 0}
+.cert strong{font-size:13px;color:#263d56}
+.cert small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.note{font-size:11px;color:#8492a1;margin-top:26px}
+[contenteditable="true"]:focus{outline:2px solid #e5bd78;outline-offset:2px;background:#fff9ed}
+@media(max-width:760px){.resume{grid-template-columns:1fr;margin:0 10px 24px}aside{padding:32px 27px}main{padding:34px 27px}.skill-grid{grid-template-columns:1fr}}
+@media print{body{background:white}.toolbar{display:none}.resume{margin:0;max-width:none;box-shadow:none;grid-template-columns:29% 71%}aside{padding:28px 22px}main{padding:32px 34px}.entry,section{break-inside:avoid}@page{size:A4;margin:8mm}}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <button class="light" id="editBtn" onclick="toggleEdit()">完成編輯</button>
+  <button onclick="window.print()">列印／另存 PDF</button>
+</div>
+
+<div class="resume">
+<aside>
+  <div class="profile-mark">林</div>
+  <h1 class="name" contenteditable="true">林輊憲</h1>
+  <div class="en-name" contenteditable="true">LIN, JHIH-SIAN</div>
+  <div class="contact">
+    <div class="side-title">聯絡資訊 / CONTACT</div>
+    <p contenteditable="true">電話｜0933-830-008</p>
+    <p contenteditable="true">Email｜gh20070117@gmail.com</p>
+    <p contenteditable="true">所在地｜台灣・台中市</p>
+    <p contenteditable="true">目前身分｜半工半讀</p>
+  </div>
+  <div class="side-title">專業技能 / SKILLS</div>
+  <div class="side-list">
+    <li contenteditable="true">機台配線｜熟悉</li>
+    <li contenteditable="true">控制盤配線｜熟悉</li>
+    <li contenteditable="true">AutoCAD｜熟悉</li>
+    <li contenteditable="true">3D 立體製圖｜熟悉</li>
+    <li contenteditable="true">控制器操作｜普通</li>
+    <li contenteditable="true">電路圖判讀｜普通</li>
+    <li contenteditable="true">PLC｜普通</li>
+  </div>
+  <div class="side-title">個人特質 / STRENGTHS</div>
+  <ul class="side-list">
+    <li contenteditable="true">細心、熱情</li>
+    <li contenteditable="true">重視作業品質與效率</li>
+    <li contenteditable="true">具備獨立作業經驗</li>
+  </ul>
+  <div class="side-title">興趣 / INTERESTS</div>
+  <p style="font-size:13px;color:#e1e8ef" contenteditable="true">機車改裝、日常電子零件維修</p>
+</aside>
+
+<main>
+  <div class="eyebrow">PROFESSIONAL RESUME</div>
+  <p class="summary" contenteditable="true">
+    具備機台配線、控制盤配線及設備實務經驗，曾獨立完成量產機拉線與研發五軸機拉線作業。
+    目前就讀資訊工程系，並持續累積機台操作、電機整合與設備相關知識。
+    做事細心、重視效率，期望進一步精進機台操作能力，朝研發機台操作及設備技術領域發展。
+  </p>
+
+  <section>
+    <h2 class="section-title">學歷背景 EDUCATION</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <strong contenteditable="true">勤益科技大學｜資訊工程系</strong>
+        <span class="date" contenteditable="true">2025－2029（預計）</span>
+      </div>
+      <p contenteditable="true">大學二年級｜就讀中</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">工作經歷 EXPERIENCE</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <strong contenteditable="true">崴立機電｜技術員</strong>
+        <span class="date" contenteditable="true">2024 年 7 月起</span>
+      </div>
+      <ul>
+        <li contenteditable="true">負責機台配線、控制盤配線及控制器操作相關作業。</li>
+        <li contenteditable="true">參與三軸機設備配線與現場作業。</li>
+        <li contenteditable="true">獨立完成量產機拉線作業。</li>
+        <li contenteditable="true">獨立完成研發五軸機拉線作業。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">專業能力 PROFESSIONAL SKILLS</h2>
+    <div class="skill-grid">
+      <div><div class="skill-top"><span>機台配線</span><span class="level">熟悉</span></div><div class="track"><div class="fill" style="width:88%"></div></div></div>
+      <div><div class="skill-top"><span>控制盤配線</span><span class="level">熟悉</span></div><div class="track"><div class="fill" style="width:88%"></div></div></div>
+      <div><div class="skill-top"><span>AutoCAD</span><span class="level">熟悉</span></div><div class="track"><div class="fill" style="width:88%"></div></div></div>
+      <div><div class="skill-top"><span>3D 立體製圖</span><span class="level">熟悉</span></div><div class="track"><div class="fill" style="width:88%"></div></div></div>
+      <div><div class="skill-top"><span>控制器操作</span><span class="level">普通</span></div><div class="track"><div class="fill" style="width:58%"></div></div></div>
+      <div><div class="skill-top"><span>電路圖判讀</span><span class="level">普通</span></div><div class="track"><div class="fill" style="width:58%"></div></div></div>
+      <div><div class="skill-top"><span>PLC</span><span class="level">普通</span></div><div class="track"><div class="fill" style="width:58%"></div></div></div>
+    </div>
+    <p class="note">技能程度依本人自評呈現；進度條僅作視覺化參考。</p>
+  </section>
+
+  <section>
+    <h2 class="section-title">證照與資格 CERTIFICATIONS</h2>
+    <div class="cert">
+      <strong contenteditable="true">3D 立體製圖</strong>
+      <small contenteditable="true">取得日期｜民國 113 年 7 月 16 日</small>
+    </div>
+    <div class="cert">
+      <strong contenteditable="true">工業配線</strong>
+      <small contenteditable="true">取得日期｜民國 112 年 9 月 6 日</small>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">自我介紹 ABOUT ME</h2>
+    <div class="entry">
+      <p contenteditable="true">
+        我是一位做事細心、熱情且重視效率的人。工作上接觸機台配線、控制盤配線與控制器操作，
+        並有獨立完成量產機及研發五軸機拉線的實務經驗。求學期間持續累積資訊工程相關知識，
+        也對機車改裝及日常電子零件維修抱有興趣。未來希望學習更深入的機台操作技術，
+        尤其是研發機台的操作與相關設備實務，持續提升專業能力。
+      </p>
+    </div>
+  </section>
+  <p class="note">本履歷可直接編輯文字。完成修改後，選擇「列印／另存 PDF」即可輸出 PDF。請確認工作起訖日期、學校正式全名及證照正式名稱後再投遞。</p>
+</main>
+</div>
+<script>
+let editing = true;
+function toggleEdit(){
+  editing = !editing;
+  document.querySelectorAll('[contenteditable="true"]').forEach(el => el.setAttribute('contenteditable', String(editing)));
+  document.getElementById('editBtn').textContent = editing ? '完成編輯' : '開始編輯';
+}
+</script>
+</body>
+</html>
